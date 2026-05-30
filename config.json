@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperfync",
+        "uuid": 827200,
+        "checksum": "z7km1"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
